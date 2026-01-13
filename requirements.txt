@@ -1,0 +1,18 @@
+# LCOE Backend Requirements
+
+# Web Framework
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic==2.5.3
+
+# Google Maps
+googlemaps==4.10.0
+
+# Optimization
+ortools==9.8.3296
+
+# Data Processing
+numpy==1.26.3
+
+# CORS
+python-multipart==0.0.6
